@@ -62,3 +62,24 @@ The five deep learning architectures were implemented to compare their performan
 Rudhireddy Sai Hasnika
 
 GitHub: https://github.com/rudhireddysaihasnika-max
+
+
+
+
+
+
+## Model Performance Comparison
+
+The five deep learning models were evaluated using final test accuracy.
+
+- **Xception:** 98%
+- **ResNet50V2:** 97%
+- **InceptionV3:** 95%
+- **NASNetMobile:** 95%
+- **ConvNeXtLarge:** 91%
+
+### Best Performing Model
+
+Xception achieved the highest test accuracy of 98%, followed by ResNet50V2 with 97%.
+
+The results demonstrate the performance of different deep learning architectures for forest fire and smoke image classification.
