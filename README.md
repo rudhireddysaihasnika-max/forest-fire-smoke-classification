@@ -133,8 +133,7 @@ The results demonstrate the performance of different deep learning architectures
 ### ConvNeXtLarge
 
 **Accuracy Graph**
-
-![ConvNeXtLarge Accuracy](ConvNeXtLarge_Accuracy.png)
+![ConvNeXtLarge Accuracy](ConvNextLarge_Accuracy.png)
 
 **Confusion Matrix**
 ![ConvNeXtLarge Confusion Matrix](ConvNextLarge_ConfusionMatrix.png)
