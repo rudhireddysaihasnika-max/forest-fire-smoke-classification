@@ -128,7 +128,7 @@ The results demonstrate the performance of different deep learning architectures
 
 **Confusion Matrix**
 
-![NASNetMobile Confusion Matrix](NASNetMobile_ConfusionMatrix.png)
+![NASNetMobile Confusion Matrix](NASNetmobile_ConfusionMatrix.png)
 
 ### ConvNeXtLarge
 
@@ -137,5 +137,4 @@ The results demonstrate the performance of different deep learning architectures
 ![ConvNeXtLarge Accuracy](ConvNeXtLarge_Accuracy.png)
 
 **Confusion Matrix**
-
-![ConvNeXtLarge Confusion Matrix](ConvNeXtLarge_ConfusionMatrix.png)
+![ConvNeXtLarge Confusion Matrix](ConvNextLarge_ConfusionMatrix.png)
