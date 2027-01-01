@@ -83,3 +83,59 @@ The five deep learning models were evaluated using final test accuracy.
 Xception achieved the highest test accuracy of 98%, followed by ResNet50V2 with 97%.
 
 The results demonstrate the performance of different deep learning architectures for forest fire and smoke image classification.
+
+
+
+
+
+## Model Performance Visualizations
+
+### Xception
+
+**Accuracy Graph**
+
+![Xception Accuracy](Xception_Accuracy.png)
+
+**Confusion Matrix**
+
+![Xception Confusion Matrix](Xception_confusionMatrix.png)
+
+### ResNet50V2
+
+**Accuracy Graph**
+
+![ResNet50V2 Accuracy](ResNet50V2_Accuracy.png)
+
+**Confusion Matrix**
+
+![ResNet50V2 Confusion Matrix](ResNet50V2_ConfusionMatrix.png)
+
+### InceptionV3
+
+**Accuracy Graph**
+
+![InceptionV3 Accuracy](InceptionV3_Accuracy.png)
+
+**Confusion Matrix**
+
+![InceptionV3 Confusion Matrix](InceptionV3_ConfusionMatrix.png)
+
+### NASNetMobile
+
+**Accuracy Graph**
+
+![NASNetMobile Accuracy](NASNetMobile_Accuracy.png)
+
+**Confusion Matrix**
+
+![NASNetMobile Confusion Matrix](NASNetMobile_ConfusionMatrix.png)
+
+### ConvNeXtLarge
+
+**Accuracy Graph**
+
+![ConvNeXtLarge Accuracy](ConvNeXtLarge_Accuracy.png)
+
+**Confusion Matrix**
+
+![ConvNeXtLarge Confusion Matrix](ConvNeXtLarge_ConfusionMatrix.png)
